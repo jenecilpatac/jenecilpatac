@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Jenecil Patac  
 
-💻 **Web Developer | Linux Operation Support**  
+💻 **Infrastructure & Application Support Engineer | Linux | Docker | Laravel**  
 
 I’m an IT professional with hands-on experience in web application development, system implementation, and Linux server operations. I enjoy solving problems at the intersection of software and infrastructure—building reliable systems that support business needs while continuously learning new technologies.  
 
