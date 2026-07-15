@@ -52,7 +52,6 @@ I’m open to collaborating on projects involving:
 
 📧 Email: jheenpatac24@gmail.com  
 🌐 GitHub: [github.com/jenecilpatac](https://github.com/jenecilpatac)  
-📱 Phone: 9380781611  
 
 ---
 
